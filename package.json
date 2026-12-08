@@ -109,7 +109,7 @@
 	},
 	"dependencies": {
 		"dayjs": "^1.11.23",
-		"temporal-polyfill": "^1.0.5"
+		"temporal-polyfill": "^1.0.9"
 	},
 	"devDependencies": {
 		"@arethetypeswrong/cli": "^0.18.5",
@@ -118,12 +118,12 @@
 		"@lewishowles/pkg-checks": "^0.2.4",
 		"@stylistic/eslint-plugin": "^5.10.0",
 		"@vitest/coverage-v8": "5.0.1",
-		"globals": "^17.13.0",
+		"globals": "^17.15.0",
 		"happy-dom": "^20.14.5",
 		"publint": "^0.3.25",
 		"vite": "npm:@voidzero-dev/vite-plus-core@1.0.0",
 		"vite-plus": "1.0.0",
-		"vue": "^3.5.43"
+		"vue": "^3.5.47"
 	},
 	"peerDependencies": {
 		"vue": "^3.5.39"
