@@ -114,7 +114,7 @@
 		"@arethetypeswrong/cli": "^0.18.5",
 		"@lewishowles/cli-style": "^0.20.0",
 		"@lewishowles/library-release-checks": "^0.3.0",
-		"@lewishowles/lint-config": "^0.8.0",
+		"@lewishowles/lint-config": "^0.9.1",
 		"@stylistic/eslint-plugin": "^5.10.0",
 		"@vitest/coverage-v8": "5.1.2",
 		"globals": "^17.15.0",
