@@ -1,2 +1,2 @@
 vp staged
-bun run check:type-declarations
+bun run check:every-export-has-types

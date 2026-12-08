@@ -88,5 +88,5 @@ export default defineConfig({
  *     Package script command.
  */
 function getExportsCheckCommand() {
-	return "bun run check:exports";
+	return "bun run check:exports-are-complete";
 }

@@ -1,10 +1,9 @@
 bun test:unit:run
-bun run check:exports
-bun run check:test-files-exist
-bun run check:type-declarations
+bun run check:exports-are-complete
+bun run check:every-helper-has-a-test-file
+bun run check:every-export-has-types
 ./support/check-readme.sh
-bun run check:runtime-deps
+bun run check:runtime-dependencies-are-approved
 bun run build
-bun run check:package-size
 bun run publint
 bun run attw
