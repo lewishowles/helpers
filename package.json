@@ -117,12 +117,12 @@
 		"@lewishowles/lint-config": "^0.8.0",
 		"@lewishowles/pkg-checks": "^0.2.4",
 		"@stylistic/eslint-plugin": "^5.10.0",
-		"@vitest/coverage-v8": "5.0.1",
+		"@vitest/coverage-v8": "5.1.0",
 		"globals": "^17.15.0",
 		"happy-dom": "^20.14.5",
 		"publint": "^0.3.25",
-		"vite": "npm:@voidzero-dev/vite-plus-core@1.0.0",
-		"vite-plus": "1.0.0",
+		"vite": "npm:@voidzero-dev/vite-plus-core@8.3.8000",
+		"vite-plus": "1.7.0",
 		"vue": "^3.5.47"
 	},
 	"peerDependencies": {
@@ -134,8 +134,8 @@
 		}
 	},
 	"overrides": {
-		"vite": "npm:@voidzero-dev/vite-plus-core@1.0.0",
-		"vitest": "5.0.1"
+		"vite": "npm:@voidzero-dev/vite-plus-core@8.3.8000",
+		"vitest": "5.1.0"
 	},
 	"engines": {
 		"node": ">=24"
