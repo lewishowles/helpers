@@ -93,11 +93,25 @@ for scenario in with-vue without-vue; do  # Current consumer's optional Vue avai
 
 	cp "$WORK_DIR/check-imports.mjs" "$CONSUMER_DIR/check-imports.mjs"
 
-	# Keep Node's error message in import_error and print it inside the failed
-	# status, so check:all reports a status line that names the failing entry.
+	# Keep the failure status to one line that names the failing scenario, then
+	# show Node's full error, including any stack trace, in a quoted block below it.
 	if ! import_error="$(node "$CONSUMER_DIR/check-imports.mjs" "$scenario" 2>&1)"; then
 		printf '\n'
-		cli_style_status failed "Packed Node imports failed for $scenario: $import_error"
+		cli_style_status failed "Packed Node imports failed for $scenario"
+		# Node's error lines as JSON strings separated by commas. This is built by
+		# hand because cli_style_json_string_array skips empty values, and the
+		# quoted block should keep Node's blank lines.
+		error_lines_json=""
+
+		# Each line of Node's error output, added to the list in order.
+		while IFS= read -r error_line; do
+			if [[ -n "$error_lines_json" ]]; then
+				error_lines_json+=","
+			fi
+			error_lines_json+="$(cli_style_json_string "$error_line")"
+		done <<< "$import_error"
+
+		cli_style_render_json quote-block "{\"title\":\"Node output\",\"lines\":[$error_lines_json]}"
 		cli_style_hint "Fix the import error, then rebuild and rerun this check."
 		printf '\n'
 		exit 1
