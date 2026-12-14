@@ -111,7 +111,7 @@
 		"temporal-polyfill": "^1.0.9"
 	},
 	"devDependencies": {
-		"@arethetypeswrong/cli": "^0.18.5",
+		"@arethetypeswrong/cli": "^0.18.6",
 		"@lewishowles/cli-style": "^0.20.0",
 		"@lewishowles/library-release-checks": "^0.3.0",
 		"@lewishowles/lint-config": "^0.9.1",
@@ -120,8 +120,8 @@
 		"globals": "^17.15.0",
 		"happy-dom": "^21.0.4",
 		"publint": "^0.3.25",
-		"vite": "npm:@voidzero-dev/vite-plus-core@8.4.0",
-		"vite-plus": "1.9.0",
+		"vite": "npm:@voidzero-dev/vite-plus-core@8.4.2000",
+		"vite-plus": "1.10.0",
 		"vue": "^3.5.47"
 	},
 	"peerDependencies": {
@@ -133,7 +133,7 @@
 		}
 	},
 	"overrides": {
-		"vite": "npm:@voidzero-dev/vite-plus-core@8.4.0",
+		"vite": "npm:@voidzero-dev/vite-plus-core@8.4.2000",
 		"vitest": "5.1.2"
 	},
 	"engines": {

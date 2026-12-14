@@ -1936,9 +1936,13 @@ isObject(null); // false
 
 ### `isPlainObject(variable: any)`
 
-Determine whether the given `variable` is a plain object literal, excluding
-arrays, `null`, and non-plain objects such as `Date`, `Map`, `Set`, or class
-instances.
+Determine whether `variable` is a plain object: an object literal or
+`JSON.parse` result from any JavaScript realm, such as a `node:vm` context or
+an iframe, or an object with a null prototype, such as `Object.create(null)`.
+Arrays, class instances, built-ins such as `Date` and `Map`, and objects
+created with `Object.create({})` are not plain. The check accepts a prototype
+that is `null` or has no prototype of its own, as is true of
+`Object.prototype` in every realm.
 
 #### Parameters
 
@@ -1952,6 +1956,7 @@ instances.
 
 ```js
 isPlainObject({ property: "value" }); // true
+isPlainObject(Object.create(null)); // true
 isPlainObject(["A", "B", "C", "D"]); // false
 isPlainObject(new Date()); // false
 isPlainObject(null); // false

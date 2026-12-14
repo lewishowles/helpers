@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.1.1: 2026-12-14
+
+### Fixed
+
+- `isPlainObject` now recognises plain objects made in another JavaScript realm, such as a `node:vm` context or an iframe, and objects with a null prototype. Objects created with `Object.create(someObject)` are no longer plain. `isEqual`, `deepMerge` and the other helpers that check for plain objects now treat cross-realm plain objects like any other plain object, so `isEqual` compares them by their contents. The same applies to objects with a null prototype, so `isEqual` now finds `Object.create(null)` with the same keys and values equal to an object literal.
+
 ## 3.1.0: 2026-11-12
 
 ### Added
