@@ -118,7 +118,7 @@
 		"@stylistic/eslint-plugin": "^6.1.0",
 		"@vitest/coverage-v8": "5.1.2",
 		"globals": "^17.15.0",
-		"happy-dom": "^20.14.5",
+		"happy-dom": "^21.0.4",
 		"publint": "^0.3.25",
 		"vite": "npm:@voidzero-dev/vite-plus-core@8.4.0",
 		"vite-plus": "1.9.0",
